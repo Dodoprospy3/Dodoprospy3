@@ -27,7 +27,7 @@ Currently exploring programming, Linux, and how everything works behind the scen
 
 ## 🧠 Interests
 
-- 🐧 Linux & Hyprland & Sway
+- 🐧 Arch Linux & Hyprland
 - 🌐 Web development
 - 💻 Programming
 - 🔓 Open-source software
@@ -41,6 +41,14 @@ Currently exploring programming, Linux, and how everything works behind the scen
 - Systems programming
 - Linux internals
 - Git & open-source workflows
+
+---
+
+## Future plans (if allah wills)
+
+- Learn the rust programming language (so eager to become a rustacean)
+- learn golang
+- try out typescript
 
 ---
 
