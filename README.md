@@ -44,11 +44,13 @@ Currently exploring programming, Linux, and how everything works behind the scen
 
 ---
 
-## Future plans (if allah wills)
+## Future Plans (if allah wills)
 
-- Learn the rust programming language (so eager to become a rustacean)
+- Learn the rust programming language (im so eager to become a rustacean)
 - learn golang
 - try out typescript
+- flame ema*s users
+- idk what else.
 
 ---
 
