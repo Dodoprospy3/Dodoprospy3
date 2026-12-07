@@ -18,22 +18,12 @@
 
 > Student developer • Linux enthusiast • Open-source explorer • Professional bug creator
 
-<!-- I am the developer and maintainer of Oozy Linux (still working on the first version) -->
-
 I build things, break things, and occasionally figure out why they broke.
 
 I'm interested in understanding computers from **silicon to software**.  
 Currently exploring programming, Linux, and how everything works behind the scenes.
 
-<!-- ---
-
-<div align="center">
-
-<img src="./assets/banner.png" width="800">
-
-</div>
-
---- -->
+---
 
 ## 🧠 Interests
 
@@ -68,8 +58,6 @@ Currently exploring programming, Linux, and how everything works behind the scen
 
 <img src="https://img.shields.io/badge/CSS-111827?style=for-the-badge&logo=css3&logoColor=1572B6">
 
-<!-- <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=3776AB"> -->
-
 <img src="https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032">
 
 </p>
@@ -82,7 +70,7 @@ i use arch, btw
 
 <br>
 
--={~-------------------------------------------~}=-
+-={~--------------------------------------~}=-
 
 <br>
 
