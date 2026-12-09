@@ -16,7 +16,7 @@
 
 # Hello, I'm Dodoprospy3. Call me "Dops" for short
 
-> Student developer • Linux enthusiast • Open-source explorer • Professional bug creator
+> student developer • Linux enthusiast • open source explorer • professional bug creator
 
 i build things, break things, and occasionally figure out why they broke.
 
@@ -25,7 +25,7 @@ currently exploring programming, Linux, and how everything works behind the scen
 
 ---
 
-## Interests
+## interests
 
 - Arch Linux & Hyprland
 - web development
@@ -54,7 +54,7 @@ currently exploring programming, Linux, and how everything works behind the scen
 
 ---
 
-## 5ools
+## tools
 
 <p align="center">
 
