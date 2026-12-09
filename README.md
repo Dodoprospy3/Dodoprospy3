@@ -18,35 +18,35 @@
 
 > Student developer • Linux enthusiast • Open-source explorer • Professional bug creator
 
-I build things, break things, and occasionally figure out why they broke.
+i build things, break things, and occasionally figure out why they broke.
 
-I'm interested in understanding computers from **silicon to software**.  
-Currently exploring programming, Linux, and how everything works behind the scenes.
-
----
-
-## 🧠 Interests
-
-- 🐧 Arch Linux & Hyprland
-- 🌐 Web development
-- 💻 Programming
-- 🔓 Open-source software
-- 🖥️ Computer systems
+im interested in understanding computers from **silicon to software**.  
+currently exploring programming, Linux, and how everything works behind the scenes.
 
 ---
 
-## 📚 Currently learning
+## Interests
 
-- JavaScript
-- Systems programming
+- Arch Linux & Hyprland
+- web development
+- programming
+- open source software
+- computer systems
+
+---
+
+## currently learning
+
+- javascript 
+- systems programming
 - Linux internals
-- Git & open-source workflows
+- git & open source workflows
 
 ---
 
-## Future Plans (if allah wills)
+## future plans (if allah wills)
 
-- Learn the rust programming language (im so eager to become a rustacean)
+- learn the rust programming language (im so eager to become a rustacean)
 - learn golang
 - try out typescript
 - flame ema*s users
@@ -54,7 +54,7 @@ Currently exploring programming, Linux, and how everything works behind the scen
 
 ---
 
-## ⚙️ Tools
+## 5ools
 
 <p align="center">
 
@@ -90,7 +90,7 @@ i use neovim, btw
 
 <!-- ---
 
-## 📊 GitHub Stats
+##  github stats
 
 <div align="center">
 
@@ -106,8 +106,8 @@ i use neovim, btw
 
 <span style="color:#986EF5">
 
-Building small things to understand big things.<br>
-Curious about how computers work from silicon to software.
+building small things to understand big things.<br>
+curious about how computers work from silicon to software.
 
 </span>
 
