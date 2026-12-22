@@ -1,3 +1,4 @@
+<!--
 <div align="center">
 
 <img src="https://img.shields.io/badge/Dodoprospy3-986EF5?style=for-the-badge&labelColor=111827&logoColor=white">
@@ -13,19 +14,19 @@
 </div>
 
 ---
+-->
+# Dodoprospy3. "Dops" for short
 
-# Hello, I'm Dodoprospy3. Call me "Dops" for short
+> GNU/Linux enthusiast • professional bug creator • arch user, btw
 
-> student developer • Linux enthusiast • open source explorer • professional bug creator
+i build things, break things, and occasionally figure out why they broke (doesnt happen).
 
-i build things, break things, and occasionally figure out why they broke.
-
-im interested in understanding computers from **silicon to software**.  
-currently exploring programming, Linux, and how everything works behind the scenes.
+interested in understanding computers from **silicon to software**.  
+currently exploring programming, GNU/Linux, and how everything works behind the scenes.
 
 ---
 
-## interests
+#### interests
 
 - Arch Linux & Hyprland
 - web development
@@ -35,26 +36,7 @@ currently exploring programming, Linux, and how everything works behind the scen
 
 ---
 
-## currently learning
-
-- javascript 
-- systems programming
-- Linux internals
-- git & open source workflows
-
----
-
-## future plans (if allah wills)
-
-- learn the rust programming language (im so eager to become a rustacean)
-- learn golang
-- try out typescript
-- flame ema*s users
-- idk what else.
-
----
-
-## tools
+#### tools
 
 <p align="center">
 
@@ -74,43 +56,10 @@ currently exploring programming, Linux, and how everything works behind the scen
 
 ---
 
-<div align="center">
-
-i use arch, btw
-
-<br>
-
--={~--------------------------------------~}=-
-
-<br>
-
-i use neovim, btw
-
-</div>
-
-<!-- ---
-
-##  github stats
+####  github stats
 
 <div align="center">
 
 <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Dodoprospy3&show_icons=true&hide_border=true&bg_color=00000000&title_color=986EF5&icon_color=986EF5">
-
-</div>
--->
----
-
-<div align="center">
-
-<div align="center">
-
-<span style="color:#986EF5">
-
-building small things to understand big things.<br>
-curious about how computers work from silicon to software.
-
-</span>
-
-</div>
 
 </div>
