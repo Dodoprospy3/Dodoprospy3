@@ -60,6 +60,6 @@ github stats:
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Dodoprospy3&show_icons=true&hide_border=true&bg_color=00000000&title_color=986EF5&icon_color=986EF5">
+<img src="https://github-readme-stats.vercel.app/api?username=Dodoprospy3&show_icons=true&hide_border=true&bg_color=00000000&title_color=908caa&icon_color=9ccfd8&text_color=e0def4&ring_color=31748f">
 
 </div>
