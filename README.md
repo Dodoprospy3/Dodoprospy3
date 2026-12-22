@@ -17,7 +17,7 @@
 -->
 ### Dodoprospy3. "Dops" for short
 
-GNU/Linux enthusiast • professional bug creator • somewhere between :q and :q!
+> professional bug creator • somewhere between :q and :q!
 
 i build things, break things, and occasionally figure out why they broke (doesnt happen).
 
