@@ -24,9 +24,9 @@ i build things, break things, and occasionally figure out why they broke (doesnt
 interested in understanding computers from **silicon to software**.  
 currently exploring programming, GNU/Linux, and how everything works behind the scenes.
 
----
+<br>
 
-#### interests
+interests:
 
 - Arch Linux & Hyprland
 - web development
@@ -34,9 +34,9 @@ currently exploring programming, GNU/Linux, and how everything works behind the 
 - open source software
 - computer systems
 
----
+<br>
 
-#### tools
+tools:
 
 <p align="center">
 
@@ -54,9 +54,9 @@ currently exploring programming, GNU/Linux, and how everything works behind the 
 
 </p>
 
----
+<hr>
 
-####  github stats
+github stats:
 
 <div align="center">
 
