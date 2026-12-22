@@ -15,26 +15,25 @@
 
 ---
 -->
-# Dodoprospy3. "Dops" for short
+### Dodoprospy3. "Dops" for short
 
-> GNU/Linux enthusiast • professional bug creator • arch user, btw
+GNU/Linux enthusiast • professional bug creator • somewhere between :q and :q!
 
 i build things, break things, and occasionally figure out why they broke (doesnt happen).
 
 interested in understanding computers from **silicon to software**.  
 currently exploring programming, GNU/Linux, and how everything works behind the scenes.
 
-<br>
+---
 
 interests:
-
-- Arch Linux & Hyprland
+- Arch Linux (BTW) & Hyprland
 - web development
 - programming
 - open source software
 - computer systems
 
-<br>
+---
 
 tools:
 
@@ -54,9 +53,7 @@ tools:
 
 </p>
 
-<hr>
-
-github stats:
+---
 
 <div align="center">
 
