@@ -60,3 +60,7 @@ tools:
 <img src="https://github-readme-stats.vercel.app/api?username=Dodoprospy3&show_icons=true&hide_border=true&bg_color=00000000&title_color=908caa&icon_color=9ccfd8&text_color=e0def4&ring_color=31748f">
 
 </div>
+
+---
+
+[read the best vim quotes](https://github.com/Dodoprospy3/best-vim-quotes)
